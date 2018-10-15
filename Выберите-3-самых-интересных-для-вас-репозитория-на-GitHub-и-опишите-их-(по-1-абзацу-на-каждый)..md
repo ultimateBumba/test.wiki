@@ -1,0 +1,3 @@
+1. [Репозиторий EpicGames](https://github.com/EpicGames). Там есть код их движка Unreal Engine 4, стороннего софта, используемого ими при разработке, код игры Unreal Tournament. Можно бесплатно качать отсюда код и, при желании, вступить в ряды сообщества разработчиков.
+2. [List of games on Github](https://github.com/leereilly/games). Это обновляемый список популярных игр с открытым кодом на Github. Интересно.
+3. [Диплом](https://github.com/YktTolyamba/diplom). Репозиторий моего диплома. Заброшен.
